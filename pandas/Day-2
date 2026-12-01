@@ -1,0 +1,25 @@
+#----------------------[ 1 dec,2026 ]-------------------
+
+#pip install pandas
+#dataframes - its a 2D data structure in python which is used to store data in tabular form(rows and columns)
+# import pandas as pd
+# data = {
+#     "ID": [101, 102, 103, 104, 105, 106, 107],
+#     "Name": ["Asha", "Ravi", "Meena", "Suresh", "Anita", "Kiran", "Ramesh"],
+#     "Department": ["IT", "HR", "Finance", "IT", "HR", "Finance", "IT"],
+#     "Salary": [65000, 58000, 72000, 60000, 55000, 70000, 68000]
+# }
+# df = pd.DataFrame(data)
+# print("\nSelect all records from the DataFrame:")
+# print(df)
+# select * from table_name;
+# insert into table_name (ID, Name, Department, Salary) values (106, 'Kiran', 'Finance', 70000);
+# print(df.head()) #By default head() method will return first 5 records from the DataFrame
+#print(df.head(6)) #This will return first 6 records from the DataFrame
+#print(df.columns.tolist()) #This will return all the column names from the DataFrame in list format
+#print(df.shape) #This will return the number of rows and columns in the DataFrame
+#print(df.info()) #This will return the summary of the DataFrame
+# print(df['Salary']) #This will return a boolean Series indicating which salaries are greater than 60000
+# df['Good Performance'] = df['Salary'] > 60000 #This will create a new column 'Good Performance' in the DataFrame based on the condition
+# print(df)
+#print(df)
