@@ -1,0 +1,46 @@
+#-----------------------------[ 2 dec, 2026 ]----------------------------------
+
+Built-in Libraries in Python
+#1. os - This module provides a way of using operating system dependent functionality like reading or writing to the file system.
+# import os
+# from pathlib import Path
+
+
+#Current Working Directory and List of Files and Directories(Folders)
+# print("Current Working Directory:", os.getcwd()) #This will return the current working directory
+# print("List of files and directories in the current directory:", os.listdir()) #This will return a list of files and directories in the current directory
+# print("List of files and directories in the specified directory:", os.listdir("C:\\Users\\Asha\\Desktop")) #This will return a list of files and directories in the specified directory
+# print("Check if a file exists:", os.path.exists("C:\\Users\\Asha\\Desktop\\file.txt")) #This will return True if the file exists, otherwise False
+# print("Check if a directory exists:", os.path.exists("C:\\Users\\Asha\\Desktop\\New folder")) #This will return True if the directory exists, otherwise False
+# print("Create a new directory:", os.mkdir("C:\\Users\\Asha\\Desktop\\New folder")) #This will create a new directory in the specified path
+# print("Remove a directory:", os.rmdir("C:\\Users\\Asha\\Desktop\\New folder"))
+
+#create multiple directories in a single call
+# demo_folder = 'MMDU'
+# #Nested folders
+# a_Folder = os.path.join(os.getcwd(), demo_folder, "2027", "BTECH", "Computer Science") #This will create a new directory in the current working directory
+# os.makedirs(a_Folder, exist_ok=True) #This will create a new directory in the specified path, if it already exists, it will not raise an error
+# print("Created a new directory:", a_Folder)
+
+# #Create a new file in the specified directory
+#file_path = os.path.join(a_Folder, "file.txt") #This will create
+# print("File path:", file_path)
+
+# with open(file_path, "w") as file: #This will create a new file in the specified path
+#     file.write("This is a sample text file.") #This will write the specified text to the file
+#     file.write("\nThis is the second line of the file.") #This will write the specified text to the file
+
+#os.exists(file_path) #This will return True if the file exists, otherwise False
+#os.path.exists(file_path) #This will return True if the file exists, otherwise False
+#os.path.isfile(file_path) #This will return True if the file exists
+#os.path.isdir(file_path) #This will return True if the directory exists
+
+#Extract file components from the file path
+#os.path.basename(file_path) #This will return the base name of the file
+#os.path.abspath(file_path) #This will return the absolute path of the file
+#os.path.dirname(file_path) #This will return the directory name of the file - Parent directory of the file
+# SplitfileName = os.path.splitext(file_path) #This will return a tuple containing the file name and the file extension
+# print("File Name:", SplitfileName) #This will return the file name without the extension
+
+# os.path.getsize(file_path) #This will return the size of the file
+# os.path.getmtime(file_path) #This will return the last modified time of the file
