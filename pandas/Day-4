@@ -1,0 +1,69 @@
+#-----------------------------------[ 03 dec, 2026 ]--------------------------------------
+
+#Method overriding - Polymorphism (one name, many duties)
+# class Employee:
+#     def role(self):
+#         print("General employee")
+# class Developer(Employee):
+#     def role(self):
+#         print("Dev Employee")
+
+
+# #it never throws error on multiple declaration, it uses the latest declaration
+# dev1 = Developer()
+# dev2 = Employee()
+# dev1.role()
+# dev2.role()
+
+#Abstraction - hiding the needed information and only exposing the information which needs to reveal to the world
+# from abc import ABC, abstractmethod
+# class Shape(ABC):
+#     @abstractmethod
+#     def area(self):
+#         pass
+
+# class Rectangle(Shape):
+#     def __init__(self, a,b):
+#         self.a = a
+#         self.b = b
+
+#     def area(self):
+#         #pass
+#         return self.a * self.b
+
+# a1 = Rectangle(50,10)
+# #a2 = Shape()
+# print(a1.area())
+
+#Polymorphism
+
+# class SMSSender:
+#     def send(self):
+#         print("SMS sent")
+
+# class EmailSender:
+#     def send(self):
+#         print("Sent Email")
+
+# for notification in [SMSSender(),EmailSender()]:
+#     notification.send()
+
+# import os
+# from pathlib import Path
+# # file_path = "data/iris2.csv"
+# # print(os.path.getmtime(file_path)) #file_path #mtime = marine time - will show the timestamp of last update of the file
+
+# # #Renaming a file
+# # os.rename(file_path,'data/demo3demo3.csv') #you can pass the variable which holding the name for the file
+# demo_path = 'notebooks/Kunal'
+# # for root, direc, file in os.walk(demo_path):
+# #     print("Root direc:- ", root)
+# #     print("Main Directory:- ", direc)
+# #     print("Files available:- ", file)
+# #os.removedirs(demo_path)
+# #os.remove('notebooks/untitled3.txt')
+
+# #Work with environment variable
+# os.environ["SetUPVariable"] = 'Python 3.6.11'
+# os.getenv('SetUPVariable')
+# os.getenv('UNKNOWN_KEY','Not Configured')
