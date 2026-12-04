@@ -1,0 +1,29 @@
+#---------------------[ 04 Dec, 2026 ]-----------------------------------------
+
+#system - machine
+#OS -> but the physical configuration are pre-defined
+import sys #sys simple means is the compiler on which we are working as of now
+
+#Python Runtime Information
+# print("Python version:- ",sys.version)
+# # print("Operating system:- ", sys.platform)
+# print("Version details:- ",sys.version_info)
+#print("Python executable file path:- ",sys.executable)
+#print("Implementation:-",sys.implementation.name)
+
+#Command-line arguments
+#print("Complete argument list:-", sys.argv)
+#print("Path modules:- ",sys.path)
+#print("Path modules:- ",sys.path[2])
+#print("Number of loaded path modules:- ",len(sys.path))
+#print("IS the module loaded or not:-", 'os' in sys.modules)
+#print("Name of loaded modules:- ",sys.modules.keys())
+#print("Number of loaded modules:- ",len(sys.modules))
+# li = [10,20,30,40,50,60]
+# print("Object size in bytes:-", sys.getsizeof(li))
+# print("Maximum integar size", sys.maxsize)
+# print("Default text encoding", sys.getdefaultencoding())
+
+# #Standard output and standard error
+# # sys.stdout.write("Message written in sys.stdout.write() function\n")
+# sys.stderr.write("Message written in sys.stdout.write() function\n")
