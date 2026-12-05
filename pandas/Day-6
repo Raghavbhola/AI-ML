@@ -1,0 +1,29 @@
+#----------------------------------[ 05 dec, 2026 ]---------------------------------------
+
+#os, sys
+#import random
+
+#when we needed repeated data, we need this for testing purpose
+#random.seed(23)
+#print("Print random number between 0 and 1:- ", random.random())
+# print("Print random number between, inclusive:- ", random.randint(-10,1))
+#print("Random integer number using range rules:-", random.randrange(10,101,10))
+#print("Random float number between a and b:-",random.uniform(1,2))
+
+#Random access to given data
+# Lry = ['Shubham', 'Navya', 'Kirtika', 'Kunal', 'Raghav', 'Yash', 'Akash']
+# print("One random choice:- ", random.choice(Lry))
+# print("Random output with number of choice 'repeated':- ", random.choices(Lry, k=8))
+# print("Unique three random output:- ", random.sample(Lry, k=3))
+
+#Deep copy vs shallow copy
+# random.shuffle(Lry)
+# print("Suffled list:- ",Lry)
+
+# li1 = ['Akash', 'Kunal', 'Raghav']
+# li2 = [0.75, 0.89, 0.78]
+# print("List mapping", random.choices(li1, weights=li2, k=5))
+
+#Random bytes and comman probability distribution
+# print("Random bytes:-", random.randbytes(5))
+#print("Normal probability distrubution", random.gauss(mu = 10, sigma = 100))
