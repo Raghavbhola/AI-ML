@@ -1,0 +1,40 @@
+#----------------------------------[07 dec, 2026]------------------------------
+
+#datetime module #pip vs uv
+#from datetime import date, datetime, time, timezone, timedelta
+# today = date.today()
+#now = datetime.now()
+# print(today)
+# print(now)
+# print(datetime.now(timezone.utc))
+
+#creating training data components
+starting_date = date(2026, 12, 7)
+start_time = time(8,30)
+start_datetime = datetime.combine(starting_date, start_time)
+#print("Training data:- ", start_datetime)
+
+#work on individual components   
+# print(start_datetime.year)
+# print(start_datetime.month)
+# print(start_datetime.day)
+# print(start_datetime.weekday())
+# print(start_datetime.strftime('%A'))
+
+#Formatted date and time
+#print('Formatted datetime:- ', start_datetime.strftime('%d-%B-%y %I-%M %p'))
+
+text_date = "14-11-26 14:30"
+parsed_date = datetime.strptime(text_date, "%d-%m-%y %H:%M")
+# print(parsed_date)
+
+#Arthemetic date
+# print("Time period after dedicated number of days:- ", start_datetime - timedelta(days=6))
+# print("Time period after dedicated number of hours:- ", start_datetime - timedelta(hours=2))
+
+# duration = start_datetime - parsed_date
+# print("Difference in days",duration.days)
+# print("Difference in seconds:- ",duration.total_seconds())
+
+reschedule = start_datetime.replace(hour = 11, minute = 30)
+print("Rescheduled time:- ",reschedule)
