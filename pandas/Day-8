@@ -1,0 +1,24 @@
+#--------------------[ 08 dec, 2026] ----------------------------------
+
+#Math-module
+#import math
+#print(dir(math)) #want to see the function offered by the library
+
+#contants
+# print("Pi:- ", math.pi)
+# print("Eular number:-", math.e)
+# print("Infinity:- ", math.inf)
+
+#Rounding and absolute values
+# print("Floor", math.floor(12.9))
+# print("Ceil", math.ceil(12.3))
+# print("Truncate:-", math.trunc(12.900101001020))
+# print("Absolute value:-",math.fabs(-25.2))
+
+#Power and log
+# print(math.sqrt(55))
+# print("Integer square root:-", math.isqrt(55))
+# print(math.pow(2,5))
+# print("Natural log:- ",math.log(math.e))
+# print(math.log10(1000))
+# print("Exponential:-", math.exp(2))
