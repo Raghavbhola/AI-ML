@@ -22,3 +22,27 @@
 # print("Natural log:- ",math.log(math.e))
 # print(math.log10(1000))
 # print("Exponential:-", math.exp(2))
+
+
+#--------------------------[ 09, dec 2026 ]-------------------------------
+
+#number theory
+# print("Factorial:-", math.factorial(1))
+# print("Greatest common divisor:-", math.gcd(27,36))
+# print("LCM(Least common multiple) of a number:- ",math.lcm(8,12))
+# print("Combinations:-", math.comb(5,2))
+# print("Permutations:-", math.perm(5,2))
+
+#trigno functions - radients
+angle_degree = 30
+angle_radient = math.radians(angle_degree)
+print("Radians:-", angle_radient)
+print("Sine:-", math.sin(angle_radient))
+print("Cose:-", math.cos(angle_radient))
+print("Back to degrees:-", math.degrees(angle_radient))
+
+#Accuracy and validation helpers
+print("Hypotenous", math.hypot(3,4))
+print(math.isclose(0.1+0.2,0.3))
+print("Is finite:-", math.isfinite(a))
+print("Is finite:-", math.isfinite(100.0))
