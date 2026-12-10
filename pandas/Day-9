@@ -1,0 +1,41 @@
+#------------------------[10 dec, 2026]---------------------------------------
+
+#statistics-module
+import statistics
+
+score = [73,18,27,70,25,52,67,34,87,27]
+#print("Scores:-", score)
+
+#measures
+# print("Arithmetic mean:-", statistics.mean(score))
+# print("Arithmetic mean in float:- ", statistics.fmean(score))
+# print("Median:- ", statistics.median(score))
+# print("Low median:-", statistics.median_low(score))
+# print("High median:-", statistics.median_high(score))
+# print("Mode :-", statistics.mode(score))
+# print("All modes:-", statistics.multimode(score))
+
+#Measure of spread
+# print("Sample varience:-", statistics.variance(score))
+# print("Population variance:-", statistics.pvariance(score))
+# print("Sample Standard deviation:-", statistics.stdev(score))
+# print("Population Standard deviation:-", statistics.pstdev(score))
+
+#quantiles - diving the dataset into small portions
+print("Quartile boundries:-", statistics.quantiles(score, n=4))
+
+#weight avg with mean()
+marks = [75,70,90,85,60]
+weights = [0.5, 0.4, 0.8, 0.7, 0.2]
+print(statistics.mean(marks))
+print("Weighted average:-",statistics.fmean(marks, weights=weights))
+
+#Relationship between two variables
+study_hour = [2,3,4,5,6,7]
+test_score = [10,16,37,67,76,89]
+
+print("Co-variance",statistics.covariance(study_hour,test_score))
+print("Co-relation",statistics.correlation(study_hour,test_score))
+regression = statistics.linear_regression(study_hour,test_score)
+print("Regression slope:-", regression.slope)
+print("Regression intercept:-", regression.intercept)
