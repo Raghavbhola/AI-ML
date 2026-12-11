@@ -1,0 +1,47 @@
+#----------------------------------[ 11 dec, 2026]-------------------------------------------
+
+
+#pip install psutili
+# import psutil
+# import os
+# print("Logical CPU Count:", psutil.cpu_count(logical=True)) #This will return the number of logical CPUs in the system
+# print("Physical CPU Count:", psutil.cpu_count(logical=False)) #This will return the number of physical CPUs in the system
+# print("CPU usage:", psutil.cpu_percent(interval=10), "%") #This will return the CPU usage percentage
+#print("Usage per CPU:-", psutil.cpu_percent(interval=5, percpu=True), "%") #This will return the CPU usage percentage for each CPU
+# cpu_freq = psutil.cpu_freq() #This will return the CPU frequency
+# print("CPU Frequency:", cpu_freq.current, "MHz") #This will return the current CPU frequency
+
+#Memory and swap information
+#memory = psutil.virtual_memory() #This will return the virtual memory statistics
+# print("Total Memory:", memory.total) #This will return the total memory in bytes
+# print(f"Total Memory: {memory.total/(1024**3):.2f} GB") #This will return the total memory in GB
+# print("Memory Usage:", memory.percent, "%") #This will return the memory usage percentage
+# print("Available Memory:", memory.available) #This will return the available memory in bytes
+# print(f"Available Memory: {memory.available/(1024**3):.2f} GB") 
+# swap = psutil.swap_memory() #This will return the swap memory statistics
+# print("Total Swap Memory:", swap.total) #This will return the total swap memory in bytes
+# print(f"Total Swap Memory: {swap.total/(1024**3):.2f} GB") #This will return the total swap memory in GB
+
+#Disk information
+#raddis queue, cache, ram, rom 
+#disk = psutil.disk_usage('/') #This will return the disk usage statistics
+# print("Total Disk Space:", disk.total) #This will return the total disk space in bytes
+# print(f"Total Disk Space: {disk.total/(1024**3):.2f} GB") #This will return the total disk space in GB
+# print("Disk Usage:", disk.percent, "%") #This will return the disk usage percentage
+# print("Free Disk Space:", disk.free) #This will return the free disk space in bytes
+# print(f"Free Disk Space: {disk.free/(1024**3):.2f} GB") #This will return the free disk space in GB
+#print("Disk partitions:", len(psutil.disk_partitions())) #This will return the disk partitions in the system
+
+#Network counters/information
+# network = psutil.net_io_counters() #This will return the network I/O statistics
+# print("Total Bytes Sent:", network.bytes_sent) #This will return the total bytes sent
+# print("Total Bytes Received:", network.bytes_recv) #This will return the total bytes received
+
+# #Current process information
+# #processes = psutil.process_iter(['pid', 'name', 'cpu_percent', 'memory_percent'])
+# process = psutil.Process(os.getpid()) #This will return the current process information
+# print("Current Process ID:", process.pid) #This will return the current process ID
+# print("Current Process Name:", process.name()) #This will return the current process name
+# print("Process status:", process.status()) #This will return the current process status
+# print("Process memory usage:", process.memory_info().rss) #This will return the current process memory usage in bytes
+# print("Process creation time:", process.create_time()) #This will return the current process creation time
