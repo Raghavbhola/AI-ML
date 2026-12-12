@@ -1,0 +1,67 @@
+
+#system utilities -> shell utilities
+#shutil - This module provides a way to perform high-level file operations like copying and moving files and directories. (shell utilities)
+# import shutil
+# from pathlib import Path
+# source_direc = Path("shutil_source")
+# backup_direc = Path("shutil_backup")
+# backingup_direc = Path("shutil_backupup")
+# source_direc.mkdir(exist_ok=True) #This will create a new directory in the current working directory
+# #backup_direc.mkdir(exist_ok=True) #This will create a new directory in the current working directory
+# source_file = source_direc / "file_moved.txt" #This will create a new file in the specified directory
+# #source_file.write_text("This is a sample text file.") #This will write the specified text to the file
+# source_file.write_text("Quartly Report\nRevenue: 25000", encoding="utf-8") #This will write the specified text to the file
+
+#Copy the file from source directory to backup directory - copy() and permission content 
+#copied_file = shutil.copy(source_file, source_direc / "file_copy.txt") #This will copy the file from source directory to source directory
+#copied_file = shutil.copy(source_file, backup_direc)
+#print("Copied file:", copied_file) #This will return the path of the copied file
+
+#It reserves the metadata of the file while copying it
+# metadata_copy = shutil.copy2(source_file, source_direc / "file_metadata_copy.txt")
+# print("Metadata copy:", metadata_copy)
+
+#copyfile() - This will copy the contents of the source file to the destination file. It does not preserve the metadata of the file.
+#shutil.copyfile(source_file, source_direc / "file_copyfile.txt") 
+
+#copytree() - This will copy the entire directory tree from the source directory to the destination directory. It does not preserve the metadata of the files.
+# shutil.copytree(source_direc, backingup_direc / "shutil_source_copytree", dirs_exist_ok=True) #This will copy the entire directory tree from the source directory to the destination directory
+# print("copyfile contents:-", (backingup_direc / "shutil_source_copytree" / "file.txt").read_text(encoding="utf-8")) #This will return the contents of the copied file
+
+#move() - This will move the file or directory from the source path to the destination path. It does not preserve the metadata of the file. 
+#We can rename the file as well.
+
+# moved_file = shutil.move(source_file, backingup_direc) #This will move the file from source directory to source directory
+# print("Moved file:", moved_file) #This will return the path of the moved file
+
+#Disk Usage Statistics/ information
+# usage = shutil.disk_usage("/") #This will return the disk usage statistics of the specified path
+# print("Total Disk Space:", usage.total) #This will return the total disk space of the specified path
+# print("Used Disk Space:", usage.used) #This will return the used disk space
+# print("Free Disk Space:", usage.free) #This will return the free disk space
+#print("Free disk space in GB:", usage.free / (1024**3)) #This will return the free disk space in GB
+
+#
+#print("Python executable path:", shutil.which("python") or shutil.which("python3")) #This will return the path of the python executable
+
+#zip file and operations - create and unpack an archive file
+# archive_name = shutil.make_archive("shutil_archive", "zip", source_direc) #This will create a zip archive of the specified directory
+# print("Archive created:", archive_name) #This will return the name of the created archive file
+
+# unpack_dir = Path("shutil_unpack")
+# if unpack_dir.exists():
+#     shutil.rmtree(unpack_dir) #This will remove the specified directory and all its contents
+# shutil.unpack_archive(archive_name, unpack_dir)
+# print("Archive unpacked to:", unpack_dir) #This will return the path of the unpacked directory
+
+#cleanup - remove the created directories and files
+# shutil.rmtree(source_direc) #This will remove the specified directory and all its
+# shutil.rmtree(unpack_dir) #This will remove the specified directory and all its contents
+
+cleanup - remove the created directories and files
+# shutil.rmtree(source_direc) #This will remove the specified directory and all its
+# shutil.rmtree(unpack_dir) #This will remove the specified directory and all its contents
+# shutil.rmtree(backingup_direc) #This will remove the specified directory and all its contents
+# shutil.rmtree(backup_direc) #This will remove the specified directory and all its contents
+# Path(archive_name).unlink() #This will remove the specified file
+# print("Cleanup completed. All created directories and files have been removed.")
