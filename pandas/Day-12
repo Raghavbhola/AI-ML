@@ -1,0 +1,66 @@
+
+
+#Openpyxl - this is a third party module which is used to read and write excel files. It can be installed using pip install openpyxl
+
+from openpyxl import Workbook, load_workbook
+from openpyxl.styles import Font, Color, PatternFill, Alignment, Border, Side
+
+fileName = "test.xlsx"
+wb = Workbook()
+sheet = wb.active
+sheet.title = "MyAIMLClass"
+
+#Add data to the sheet/rows using append method
+sheet.append(["Roll No", "Name", "Age", "Gender"])
+sheet.append([1, "John", 20, "Male"])
+sheet.append([2, "Alice", 22, "Female"])
+sheet.append([3, "Bob", 21, "Male"])
+sheet.append([4, "Eve", 23, "Female"])
+sheet.append([5, "Charlie", 24, "Male"])
+
+#Access and modify cells
+sheet["F1"] = "Total Students"
+sheet["F2"] = "=COUNTA(A2:A6)"
+sheet.cell(row=7, column=1, value="This is a test")
+sheet.cell(row=8, column=1, value="This is another test")
+sheet.cell(row=7, column=1).font = Font(bold=True, color="FF0000")
+sheet.cell(row=8, column=1).font = Font(italic=True, color="07ef1e")
+sheet["F1"].border = Border(left=Side(style='thin'), right=Side(style='thin'), top=Side(style='thin'), bottom=Side(style='thin'))
+sheet["F2"].border = Border(left=Side(style='thin'), right=Side(style='thin'), top=Side(style='thin'), bottom=Side(style='thin'))
+
+#Format the header row
+#header_font = Font(bold=True, color="A332A0")
+for cell in sheet[1]:
+    cell.font = Font(bold=True, color="A332A0")
+    cell.fill = PatternFill(start_color="FFFF00", end_color="FFFF00", fill_type="solid")
+    cell.alignment = Alignment(horizontal="center", vertical="center")
+    cell.border = Border(left=Side(style='thin'), right=Side(style='thin'), top=Side(style='thin'), bottom=Side(style='thin'))
+
+#Adjust the width, freeze the header row and add filters
+for column, width in {"A": 10, "B": 20, "C": 10, "D": 10}.items():
+    sheet.column_dimensions[column].width = width
+
+sheet.freeze_panes = "A2"
+sheet.auto_filter.ref = "A1:D1"
+
+#Adding a new sheet and adding data to it
+newSheet = wb.create_sheet(title="NewSheet")
+newSheet.append(["Product", "Price", "Quantity"])
+newSheet.append(["Laptop", 1000, 5])
+newSheet.append(["Mouse", 20, 10])
+newSheet.append(["Keyboard", 50, 7])
+
+#Load an existing workbook and read data from it
+wb2 = load_workbook(fileName)
+print("Workbooks in the file:", wb2.sheetnames)
+existingSheet = wb2["MyAIMLClass"]
+print("Data in the existing sheet:")
+print("maximum rows:", existingSheet.max_row)
+print("maximum columns:", existingSheet.max_column)
+print("Cell B2 value:", existingSheet["B2"].value)
+# for row in existingSheet.iter_rows(values_only=True):
+#     print(row)    
+#sheet2 = wb2.active
+
+#Save the workbook
+wb.save(fileName)
