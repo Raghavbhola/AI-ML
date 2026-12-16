@@ -1,7 +1,9 @@
-#---------------------------[ 14 dec,2026 ]------------------------------------
+#-----------------------------------[ 14 dec,2026 ]-----------------------------------------
+
 
 
 #Openpyxl - this is a third party module which is used to read and write excel files. It can be installed using pip install openpyxl
+
 
 from openpyxl import Workbook, load_workbook
 from openpyxl.styles import Font, Color, PatternFill, Alignment, Border, Side
@@ -61,6 +63,7 @@ print("maximum columns:", existingSheet.max_column)
 print("Cell B2 value:", existingSheet["B2"].value)
 # for row in existingSheet.iter_rows(values_only=True):
 #     print(row)    
+
 #sheet2 = wb2.active
 
 #Save the workbook
