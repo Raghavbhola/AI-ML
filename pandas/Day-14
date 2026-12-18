@@ -1,0 +1,17 @@
+#--------------------------[ 18,dec 2026]---------------------------------
+
+
+#Write the excel file with our own data and created multiple sheets in one workbook
+# fileName = "Sample-Employee-Data1.xlsx"
+# with pd.ExcelWriter(fileName, engine='openpyxl') as writer:
+#     table.to_excel(writer, sheet_name="AIML-Class", index=False)
+#     table.groupby("Department", as_index=False)["Salary"].sum().to_excel(
+#         writer, sheet_name="Department Summary", index=True
+#     )
+
+# #Read complete file and selected Excel content
+# loaded = pd.read_excel(fileName, sheet_name="AIML-Class")
+# all_sheets = pd.read_excel(fileName, sheet_name=None)
+# #print("Loaded rows:\n", loaded)
+# #print("All data:\n", all_sheets)
+# print("Available sheets\n", list(all_sheets))
