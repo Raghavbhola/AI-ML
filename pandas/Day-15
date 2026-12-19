@@ -1,0 +1,42 @@
+#---------------------------------[19 dec, 2026]-------------------------------------
+
+
+#numpy - Array operation - we are going to perform with the help of this library 
+import numpy as np
+numbers = np.array([10,20,30,40,50,60])
+matrix = np.array([[100000000000555,2,3],[4,5,6],[7,8,9]], dtype=str)
+
+#General functions
+# print("Array:-", numbers)
+# print("Dimensions:-", numbers.ndim)
+# print("Dimensions:-", matrix.ndim)
+# print("Shape:-", matrix.shape)
+# print("Size:-", matrix.size)
+# print("Datatype:-", matrix.dtype)
+# print(matrix)
+
+#Create comman arrays
+# print("Zeros:-", np.zeros((3,3)))
+#print("Ones:-", np.ones((4,4)))
+# print("Range:-", np.arange(0,11,2))
+# print("Evenly spaced:-", np.linspace(0,2,15))
+
+#Indexing, slicing and filtering
+# print("First value", numbers[0])
+# print("Slicing:- ", numbers[1:4])
+# print("Work on condition", numbers[numbers < 25])
+
+#Vectorized calculations and stats
+# print("Doubles", numbers *2)
+# print("Square root:-", np.sqrt(numbers))
+# print("Sum of element:-", numbers.sum())
+# print("Mean of array", numbers.mean())
+# print("Max and min", numbers.max(), numbers.min())
+# print("Standard division:-", numbers.std())
+
+#Reshape, flatten and combine of array
+reshaped = np.arange(1,13).reshape(3,4)
+print("Reshaped array\n", reshaped)
+#print("Flatten array:-", reshaped.flatten())
+print("Column totals:-", reshaped.sum(axis=0))
+print("Vertical stack\n", np.vstack((reshaped, [[50,60,70,80]])))
