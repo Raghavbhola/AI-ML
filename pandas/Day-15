@@ -1,6 +1,10 @@
 #---------------------------------[19 dec, 2026]-------------------------------------
 
 
+#Numpy CheatSheet====>
+#https://assets.datacamp.com/blog_assets/Numpy_Python_Cheat_Sheet.pdf
+
+
 #numpy - Array operation - we are going to perform with the help of this library 
 import numpy as np
 numbers = np.array([10,20,30,40,50,60])
