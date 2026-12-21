@@ -1,6 +1,7 @@
 #---------------------------------[19 dec, 2026]-------------------------------------
 
 
+
 #Numpy CheatSheet====>
 #https://assets.datacamp.com/blog_assets/Numpy_Python_Cheat_Sheet.pdf
 
@@ -25,10 +26,12 @@ matrix = np.array([[100000000000555,2,3],[4,5,6],[7,8,9]], dtype=str)
 # print("Range:-", np.arange(0,11,2))
 # print("Evenly spaced:-", np.linspace(0,2,15))
 
+
 #Indexing, slicing and filtering
 # print("First value", numbers[0])
 # print("Slicing:- ", numbers[1:4])
 # print("Work on condition", numbers[numbers < 25])
+
 
 #Vectorized calculations and stats
 # print("Doubles", numbers *2)
@@ -37,6 +40,7 @@ matrix = np.array([[100000000000555,2,3],[4,5,6],[7,8,9]], dtype=str)
 # print("Mean of array", numbers.mean())
 # print("Max and min", numbers.max(), numbers.min())
 # print("Standard division:-", numbers.std())
+
 
 #Reshape, flatten and combine of array
 reshaped = np.arange(1,13).reshape(3,4)
