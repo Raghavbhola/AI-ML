@@ -1,0 +1,38 @@
+#-------------------------------[ 23 dec, 26]-------------------------------------
+
+
+import matplotlib.pyplot as plt
+months = ['Jan', 'Feb','March', 'April', 'May']
+sales = [120, 435, 263, 170, 210]
+expenses = [90, 100, 110,130, 150]
+
+# sales = [120, 180, 240, 300, 360]
+# expenses = [90, 100, 110,120, 130]
+fig,axes = plt.subplots(2,2, figsize=(10,10))
+
+axes[0,0].plot(months, sales, marker = "o", label = "Sales")
+axes[0,0].plot(months, expenses, marker = "s", label = "Expenses")
+axes[0,0].set_title("Line Chart")
+axes[0,0].set_xlabel("Months")
+axes[0,0].set_ylabel("Amount (In USD)")
+axes[0,0].legend()
+axes[0,0].grid(alpha=1)
+
+axes[0,1].bar(months, sales, color = "green")
+axes[0,1].set_title("Bar Chart")
+axes[0,1].set_xlabel("Months")
+axes[0,1].set_ylabel("Amount (In USD)")
+
+#axes[1,0].pie(sales, labels = months, autopct = "%1.1f%%")
+axes[1,0].pie([40,30,20,10], labels = ["Python", "SQL", "Cloud", "Java"], autopct = "%1.1f%%")
+axes[1,0].set_title("Pie Chart")
+
+axes[1,1].scatter(sales, expenses, color = "darkred")
+axes[1,1].set_title("Pie Chart")
+axes[1,1].set_xlabel("Months")
+axes[1,1].set_ylabel("Amount (In USD)")
+
+fig.suptitle("Freq used chart for Class demo")
+plt.tight_layout()
+plt.savefig("ClassDemo1.png", dpi = 150, bbox_inches = None)
+plt.show()
