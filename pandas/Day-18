@@ -1,0 +1,21 @@
+#---------------------------[ 24 dec, 2026 ]-----------------------------------
+
+
+#Seaborn - will play a role as companion to matplotlib
+# import matplotlib.pyplot as plt
+# import seaborn as sea 
+
+# #sea.barplot(x = ["Python", "Java", "SQL", "Excel"],y = [10,20,30,40])
+# sea.barplot(x = months,y = sales)
+# plt.title("Students per course")
+# plt.show()
+# from PIL import Image, ImageDraw
+
+# img = Image.new("RGB", (300,150), "white")
+# draw = ImageDraw.Draw(img)
+# draw.rectangle((30,30,270,120), fill = "Red", outline="green")
+# draw.text((85,65), "Python Example", fill="Black")
+# draw.circle(xy= (150,120),radius = 5, fill="yellow")
+# img.save("Demo.png")
+# #img.show()
+# print("Image created and saved successfully")
