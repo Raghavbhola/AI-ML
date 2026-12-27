@@ -1,2 +1,64 @@
 #--------------------------------------[25 dec, 2026]---------------------------------------------
 
+
+import pandas as pd
+import numpy as np
+
+#Load the dataset
+df = pd.read_csv('software_companies_dataset_v2.csv')
+df['Incorporation_Date'] = pd.to_datetime(df['Incorporation_Date'])
+df['Last_Funding_Date'] = pd.to_datetime(df['Last_Funding_Date'])
+df.head(10)
+
+df.tail(10)
+
+df.shape  
+
+df.columns.to_list()
+
+df.dtypes
+
+#Generate summary stats for the given sheet (numerical columns)
+df.describe()
+
+
+#Generate summary stats for the given sheet (numerical columns) - categorical columns
+df.describe(include='object')
+
+
+df.describe(include='str')
+
+
+#check the total number of missing values in each column
+df.isnull().sum() #sql -> Filter (primary key -> where -> having ) - subquery
+
+
+#check the total number of missing values from every column
+df.isnull().sum().sum() #sql -> Filter (primary key -> where -> having ) - subquery
+
+
+#Displaying a set of random sample of 10 rows
+df.sample(10, random_state=42)
+
+#df[['Company_ID','Company_Name', 'Incorporation_Date']].head()
+
+#Display the rows where industry is Gaming
+df[df['Industry'] == 'Gaming'].head()
+
+#Display the rows where industry is Gaming
+df[df['Employees'] > 10000 ].head()
+
+#Display the rows where industry is Gaming
+#df[df['Year_Founded'] > 2010 ].head()
+
+#Display the rows where industry is Gaming
+#df[df['Profit_Margin'] > 25 ].head()
+
+#Display the rows where industry is Gaming
+df[df['Ownership_Type'].isin(['Public', 'Private']) ].head(20)
+
+
+
+df[(df['Ownership_Type'] == "Public") & (df["Employees"] > 10000)].head()
+
+
