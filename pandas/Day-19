@@ -64,6 +64,7 @@ df[(df['Ownership_Type'] == "Public") & (df["Employees"] > 10000)].head()
 
 
 
+
 #---------------------------------[ 28 Dec, 2026 ]------------------------------------------------------
 
 #dataset to be sorted by 1 value followed by another value
@@ -148,7 +149,10 @@ df['Last_Funding_Date'].max()
 
 
 
-#---------------------------------------------------------[ 29 dec, 2026 ]---------------------------------------------------
+
+
+#---------------------------------------------------------[ 29 dec, 2026 ]----------------------------------------------------
+
 
 #Extract the incorporation year into a new column incorporation_year
 df['Incorporation_Year'] = df['Incorporation_Date'].dt.year
@@ -195,12 +199,4 @@ df['Company_ID'].duplicated().sum()
 #create a dataset - duplicate-free based on company-id
 df_no_dupes = df.drop_duplicates(subset='Company_ID')
 df_no_dupes.shape
-
-
-
-
-
-
-
-
 
