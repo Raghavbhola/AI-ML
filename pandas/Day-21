@@ -1,0 +1,69 @@
+#-----------------------------------------------------[ 31 dec, 2026 ]-------------------------------------------------
+
+
+
+#Rename the column's old name with column's new name
+df.rename(columns={'Headquarters_City':'Headquarters'}).head()
+
+#drop rows where values are missing 
+df_drop = df.dropna(subset=['Employee_Satisfaction'])
+df_drop.shape
+
+
+#we want to change the pattern - column name convert into lowercase
+df_lower = df.copy()
+#df_lower.shape
+df_lower.columns = df_lower.columns.str.upper()
+df_lower.columns.tolist()
+
+
+#Adding prefix to all coluimn names
+df_pref = df.copy()
+df_pref.columns = ['2026_' + c for c in df_pref.columns]
+df_pref.columns.tolist()
+
+#create a subset with only catogerical columns
+df.select_dtypes(include='str').head()
+
+
+#create a subset with only catogerical columns
+#df.select_dtypes(include='number').head()
+df.select_dtypes(include=np.number).head(10)
+
+#Find the correlation matrix of numerical columns
+df.select_dtypes(include='number').corr()
+
+
+#find the covariance matrix of numerical data/column
+df.select_dtypes(include='number').cov()
+
+#Find the 25th,50th and 75th percent of Annual_Revenue
+df['Employees'].quantile([0.25,0.5,0.75, 1])
+
+#Find the companies where Employee_satisfaction is above than the dataset avg
+df[df['Employee_Satisfaction'] > df['Employee_Satisfaction'].mean()].head(10)
+
+#find the companies where annual_revenue is between a range (10M to 50M)
+df[df['Annual_Revenue'].between(10_000_000,50_000_000)].shape
+
+#find the companies who's headquarter_city contains a letter 'a' 
+df[df['Headquarters_City'].str.contains('a', case=False, na=False)].head()
+
+#convert the company_name to uppercase in a new column Company_Name_Upper
+df['Company_Name_Upper'] = df['Company_Name'].str.upper()
+df[['Company_Name', 'Company_Name_Upper']].head(10)
+
+
+#find the length of each company name in a new column Name_Length
+df['Company_Name_length'] = df['Company_Name'].str.len()
+df[['Company_Name', 'Company_Name_length']].head(10)
+
+
+#Split company_name into two parts using the first space
+df['Name_Part1'] = df['Company_Name'].str.split().str[0]
+df['Name_Part2'] = df['Company_Name'].str.split().str[1]
+df[['Company_Name', 'Name_Part1', 'Name_Part2']].head(10)
+
+
+
+
