@@ -52,54 +52,8 @@ df.nsmallest(10,'Market_Share')[['Company_Name', 'Market_Share']]
 
 
 
+
 #---------------------------------[ 28 Dec, 2026 ]------------------------------------------------------
-
-#dataset to be sorted by 1 value followed by another value
-df.sort_values(['Year_Founded', 'Country']).head()
-
-#Create a new column based on any data (Revenve per Employee)
-df['Revenue_Per_Employee'] = df['Annual_Revenue']/df['Employees']
-df[['Company_Name', 'Revenue_Per_Employee']].head(10)
-
-
-#create a new column to find company's age WRT current year
-df['Company_age'] = 2026 -  df['Year_Founded']
-df[['Company_Name', 'Company_age']].head(10)
-
-#Create a new column High_AI_Adoption, if Adoption rate is more than 70
-df['High_AI_Adoption'] = np.where(df['Adoption_Rate_AI'] > 70, 'Yes', 'No')
-df[['Company_Name', 'Adoption_Rate_AI', 'High_AI_Adoption']].head(10)
-
-#Find the number of unique industries
-df['Industry'].nunique()
-
-
-#list all unique ownership_Type values
-a = df['Ownership_Type'].dropna().unique().tolist()
-type(a)
-
-df['Industry'].value_counts()
-
-df['Country'].value_counts()
-
-df['Employees'].mean()
-
-
-df['Annual_Revenue'].median()
-
-df['Profit_Margin'].max(), df['Profit_Margin'].min()
-
-
-#loc function is used to select, filter, modify and perform certain operations on data in a dataframe
-
-df.loc[df['Annual_Revenue'].idxmax(), ['Company_Name', 'Annual_Revenue']]
-
-
-#df.loc[df['Employee_Satisfaction'].idxmin(),['Company_Name','Employee_Satisfaction']]
-
-df.nlargest(10,'R&D_Spending')[['Company_Name', 'R&D_Spending']]
-
-df.nsmallest(10,'Market_Share')[['Company_Name', 'Market_Share']]
 
 
 #find the avg. annual_revenue by industry
