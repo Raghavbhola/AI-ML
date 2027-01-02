@@ -1,0 +1,21 @@
+#--------------------------------------------[ 02 Jan, 2027 ]-------------------------------------------------------
+
+
+
+
+#find the top 5 most comman headquarter-city values
+
+df['Headquarters_City'].value_counts().head()
+
+#creating a pivot table showing avg. Annual_revenue by industry and ownership_type
+pd.pivot_table(df,values='Annual_Revenue', index='Industry',columns='Ownership_Type', aggfunc='sum', dropna=True)
+
+#pivot-table - mean Employees by country and customer-segment
+pd.pivot_table(df, values='Employees', index='Country', columns='Customer_Segment', aggfunc='mean')
+
+#crosstab - cross tabular
+pd.crosstab(df['Industry'],df['Ownership_Type']) 
+
+#-----------------------------------------------
+
+pd.crosstab(df['Country'], df['Risk_Rating'])
